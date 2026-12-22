@@ -1,6 +1,9 @@
 {
-      "latest_version": "1.0.9",
-      "min_supported_version": "1.0.9",
-      "download_url": "http://halo2pc.online/downloads/antimacro.zip",
-      "notes": "Texto corto de novedades"
+  "latest_version": "1.1.0",
+  "min_supported_version": "1.0.9",
+  "download_url": "https://halo2pc.online/downloads/antimacro.zip",
+  "sha256": "ea124dab2d017ed359f41826bc4382329ca6b66121b72e344dd539f3a7e612d7",
+  "notes": "AntiMacro 1.1.0",
+  "changelog": "Nueva formula de deteccion de doubleshot con 14 features y tolerancias de 4/6 ms; una sola pareja valida dispara MACRO sin estado SOSPECHOSO. Perfil de arma activo por partida (solo Battle Rifle en Starting/Secondary, con FallbackBR). Mando XInput fisico a 1 ms con bindings del juego y aprendizaje de layout personalizado. Guardian endurecido: lectura externa como senal alta, KickScore=1, manifiesto de DLLs del juego, deteccion EAT/forwarders/vtable, xlive autoprotegida y x360ce confiable por firmante. Seguridad: respuestas firmadas RSA-3072, HMAC renovado, manifiesto y validacion fail-closed de 30 modulos .pyd, /hello ampliado a 16 KB. Overlay compacto de dos lineas. Backend: peer kick, firma RSA, rearme de castigo por reingreso, password de invitado por admin, mensajes por instancia y whitelist de firmante x360ce. Updater con manifiesto RSA y sha256 obligatorio.",
+  "sig": "081fcd2076d26d89b8f582ed25d59c52d15ce3ce6a32a01e283cf7f6cac0c41f18be9a9ecbef8861f4e14cfd03ef368a796bc004f2be7981e0dfc9fa417150f1fba8f048d0b3a9d9cf7ba9c7e4bca6a0784b0f5d3e487185943f7696eaf01671d3991eb4e5a89cbb69007316aa87f3c26e51b9f02560ba13e9b4de175e204161d6683261a1badd4073eddcbf99d36b7e51095686a857cd3651531d41b5e9ba64d974a3a717e3331adab80da32ceaeab618513b509c80932e8d9b7a39532d0d3cf12e5d941cc223129bd0056a89a9dab6fc818fbc9845e2d3ddc796a42040317b00266aa7c63711c400e856835b106aa7a927873291ced7c5e7b9c9de42ef800caec617acd1022a82a1bc7858f9f84017357171646bc36172708d128a704494443cbb8a2b1b58939d76ecc109a3e81edbfae0f575da990316c6bedb4527c84a02f5ab27957b888466b375e0b3a0dce30f8f4cc97f2a493e4910c7858647499ebc7d252a0ec62145aa9b69825f8fa1773e087efb1de61709b7e43f83f5aa251510"
 }
